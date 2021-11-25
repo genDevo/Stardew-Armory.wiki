@@ -1,0 +1,1 @@
+Just look at JEI, each recipe requires 60 cinder shards
