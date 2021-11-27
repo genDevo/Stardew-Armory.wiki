@@ -3,5 +3,5 @@
 * Crabshell Ring - Fishing treasure drop
 * Soul Glutton Ring - Bastion treasure and bridge chest
 * Slime Charmer Ring - Jungle temple chest
-* Napalm Ring - Nether fortress
+* Napalm Ring - Nether fortress, broken portal chest
 * Vampire Ring - Bastion, woodland mansion
